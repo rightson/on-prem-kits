@@ -1,0 +1,63 @@
+{
+  "name": "@on-prem-kits/npm-cross-platform-helper",
+  "version": "1.0.0",
+  "description": "Cross-platform NPM package downloader for offline on-premises environments. Download packages for RH8 Linux while running on Windows, with support for native modules and self-signed certificates.",
+  "main": "lib/npm-cross-platform.js",
+  "bin": {
+    "npm-cross-platform": "lib/npm-cross-platform.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node lib/npm-cross-platform.js",
+    "download:rh8": "node lib/npm-cross-platform.js --platform linux --arch x64",
+    "download:ubuntu": "node lib/npm-cross-platform.js --platform linux --arch x64 --libc glibc",
+    "download:windows": "node lib/npm-cross-platform.js --platform win32 --arch x64",
+    "list": "node lib/npm-cross-platform.js --list"
+  },
+  "keywords": [
+    "npm",
+    "cross-platform",
+    "offline",
+    "on-premises",
+    "enterprise",
+    "package-manager",
+    "prebuild",
+    "native-modules",
+    "RH8",
+    "Red Hat",
+    "Ubuntu",
+    "Windows",
+    "self-signed-ssl"
+  ],
+  "author": "On-Prem Kits",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "dependencies": {
+    "tar": "^6.2.0"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rightson/on-prem-kits.git",
+    "directory": "npm-helper"
+  },
+  "bugs": {
+    "url": "https://github.com/rightson/on-prem-kits/issues"
+  },
+  "homepage": "https://github.com/rightson/on-prem-kits#readme",
+  "files": [
+    "lib/",
+    "bin/",
+    "config/",
+    "README.md"
+  ],
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "preferGlobal": true
+}

@@ -1,0 +1,70 @@
+{
+  "targetPlatform": "linux",
+  "targetArch": "x64",
+  "targetLibc": "glibc",
+  "nodeVersion": "v18.0.0",
+  "registry": "https://registry.npmjs.org",
+  "downloadDir": "./downloads",
+  "strictSSL": false,
+  "verbose": true,
+  "commonPackages": {
+    "buildTools": [
+      "typescript",
+      "webpack",
+      "webpack-cli",
+      "babel-cli",
+      "@babel/core",
+      "@babel/preset-env"
+    ],
+    "devTools": [
+      "eslint",
+      "prettier",
+      "jest",
+      "mocha",
+      "chai"
+    ],
+    "utilities": [
+      "lodash",
+      "moment",
+      "axios",
+      "express"
+    ]
+  },
+  "prebuildConfig": {
+    "enabled": true,
+    "downloadTimeout": 30000,
+    "retryAttempts": 3
+  },
+  "platforms": {
+    "rh8": {
+      "platform": "linux",
+      "arch": "x64",
+      "libc": "glibc",
+      "description": "Red Hat Enterprise Linux 8"
+    },
+    "ubuntu22": {
+      "platform": "linux",
+      "arch": "x64",
+      "libc": "glibc",
+      "description": "Ubuntu 22.04 LTS"
+    },
+    "windows": {
+      "platform": "win32",
+      "arch": "x64",
+      "libc": null,
+      "description": "Windows 11/10"
+    },
+    "macos": {
+      "platform": "darwin",
+      "arch": "x64",
+      "libc": null,
+      "description": "macOS (Intel)"
+    },
+    "macos-arm": {
+      "platform": "darwin",
+      "arch": "arm64",
+      "libc": null,
+      "description": "macOS (Apple Silicon)"
+    }
+  }
+}
